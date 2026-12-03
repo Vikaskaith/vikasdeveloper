@@ -171,7 +171,7 @@ i { font-style: italic; }
 
 /* Skills */
 .skill-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
-.skill { background: var(--card); border-radius: 12px; padding: 36px 30px; display: grid; grid-template-columns: auto 1fr; gap: 20px; align-items: center; transition: transform .6s var(--ease), background-color .4s; }
+.skill { background: var(--card); border-radius: 12px; padding: 20px; display: grid; grid-template-columns: auto 1fr; gap: 20px; align-items: center; transition: transform .6s var(--ease), background-color .4s; }
 .skill:hover { transform: translateY(-8px); background: #1c1c1c; }
 .sk-ico { width: 72px; height: 72px; border-radius: 50%; background: #0c0c0c; display: grid; place-items: center; }
 .sk-ico img { max-height: 40px; width: auto; }

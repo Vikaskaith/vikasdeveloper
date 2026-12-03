@@ -27,14 +27,14 @@ export default function Testimonials() {
             <div className="testi-stage" id="testiStage" data-testid="testimonial-slider">
               <article className="testi-card active"><div className="quote">“</div>
                 <h3>Vikas Kaith did an excellent job developing our website. His attention to detail, technical knowledge, and understanding of our requirements made the entire process smooth. The website looks professional, loads fast, and works perfectly across all devices.</h3>
-                <div className="author"><Image src="/images/testimonails.png" alt="Vikas Kaith" width={64} height={64} priority /> <div><h4>Deepak </h4><span>CEO, Founder</span></div></div></article>
+                <div className="author"><Image src="/images/profile.png" alt="Vikas Kaith" width={64} height={64} priority /> <div><h4>Deepak </h4><span>CEO, Founder</span></div></div></article>
               <article className="testi-card">
                 <div className="quote">“</div>
                 <h3>Working with Vikas Kaith was a great experience. He understood our eCommerce requirements and delivered a clean, modern, and user-friendly Shopify store. His communication and problem-solving skills were impressive.</h3>
-                <div className="author"><Image src="/images/testimonails.png" alt="Vikas Kaith" width={64} height={64} priority /> <div><h4>Dheeraj Kumar</h4><span>E-commerce Business Owner</span></div></div></article>
+                <div className="author"><Image src="/images/profile.png" alt="Vikas Kaith" width={64} height={64} priority /> <div><h4>Dheeraj Kumar</h4><span>E-commerce Business Owner</span></div></div></article>
                            <article className="testi-card"><div className="quote">“</div>
                 <h3>He did a wonderful job and delivered before the deadline. Also did small task task which was not a part of job description, Highly Recommended Freelancer hope to work with you Soon</h3>
-                <div className="author"><Image src="/images/testimonails.png" alt="Vikas Kaith" width={64} height={64} priority /> <div>
+                <div className="author"><Image src="/images/profile.png" alt="Vikas Kaith" width={64} height={64} priority /> <div>
                     <h4>Kangaroodesign</h4>
                     <span>CEO, Founder</span></div></div>
                 </article>

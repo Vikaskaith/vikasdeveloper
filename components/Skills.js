@@ -21,7 +21,7 @@ export default function Skills() {
       image: "/images/webflow.png",
       alt: "Webflow",
       percentage: 90,
-      label: "Webflow Design",
+      label: "Webflow Development",
       bar: 90,
     },
     {
@@ -30,6 +30,34 @@ export default function Skills() {
       percentage: 95,
       label: "Adobe XD",
       bar: 95,
+    },
+    {
+      image: "/images/shopify.png",
+      alt: "Shopify Development",
+      percentage: 100,
+      label: "Shopify Development",
+      bar: 100,
+    },
+        {
+      image: "/images/js.png",
+      alt: "JavaScript & jQuery",
+      percentage: 92,
+      label: "JavaScript & jQuery",
+      bar: 92,
+    },
+   {
+      image: "/images/php.png",
+      alt: "PHP & MySQL",
+      percentage: 90,
+      label: "PHP & MySQL",
+      bar: 90,
+    },
+      {
+      image: "/images/next2.png",
+      alt: "Next.js Development",
+      percentage: 85,
+      label: "Next.js Development",
+      bar: 85,
     },
   ];
 

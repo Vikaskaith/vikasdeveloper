@@ -4,7 +4,7 @@ const works = [
   ["/images/frame-1.jpg", "HTML Landing Page", "Real estate"],
   ["/images/frame-2.jpg", "Wordpress Website", "West Hollywood Locksmith"],
   ["/images/frame-3.png", "Wordpress Landing Page", "Locksmith Los Angeles"],
-  ["/images/frame-1.jpg", "Web Design", "Laptop PSD showcase"],
+  ["/images/dashbaord.png", "Web Design", "Admin Dashboard"],
 ];
 
 export default function Works() {
