@@ -24,7 +24,12 @@ export const metadata: Metadata = {
   icons: {
     icon: "/favicon.svg",
   },
+    verification: {
+    google: "googlea426262d27b3a181",
+  },
 };
+
+
 
 export default function RootLayout({
   children,
