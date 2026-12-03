@@ -21,6 +21,20 @@ export const metadata: Metadata = {
   title: "Vikas Kaith | Senior WordPress & E-commerce Developer",
   description:
     "Vikas Kaith is a Senior Web Developer with 7+ years of experience in WordPress, Shopify, Webflow, and Next.js. Building modern, responsive, and high-performance websites that drive business growth.",
+  keywords: [
+    "Senior WordPress Developer",
+    "WordPress Developer",
+    "Shopify Developer",
+    "Webflow Developer",
+    "Freelance WordPress Developer",
+    "Next.js Developer",
+  ],
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
   icons: {
     icon: "/favicon.svg",
   },
