@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     icon: "/favicon.svg",
   },
     verification: {
-    google: "googlea426262d27b3a181",
+    google: "abrV2Kui3ulQYqCtdiiKe3NXObsuEx9LQLYJ7ElzqsA",
   },
 };
 
